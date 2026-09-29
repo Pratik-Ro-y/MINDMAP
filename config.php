@@ -8,10 +8,10 @@ define('DB_USER', 'if0_42765899');
 define('DB_PASS', 'Royal031105'); 
 define('DB_NAME', 'if0_42765899_mindmap_generator');
 
-define('OCR_SPACE_API_KEY', 'K83275485088957'); // paste the key from the email
+define('OCR_SPACE_API_KEY', 'api key here'); // paste the key from the email
 
 // --- Application Configuration ---
-define('BASE_URL', 'http://mindmap.xo.je/');
+define('BASE_URL', 'domain here');
 
 // --- Database Connection ---
 try {
