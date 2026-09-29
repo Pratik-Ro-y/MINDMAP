@@ -68,7 +68,7 @@ This project is deployed on free shared hosting (InfinityFree). A few things to 
 - The `vendor/` folder must be uploaded in full (zip and extract server-side if your host's file manager struggles with many small files).
 - Image uploads are OCR'd via the OCR.space hosted API (not a local Tesseract binary), so this works on free shared hosting too — it just needs a valid `OCR_SPACE_API_KEY` in `config.php`. Text files, PDFs, and images all work in both local and shared-hosting environments.
 - Password-protected/secured PDFs are not supported by the parsing library and will return a clear error message.
-- ⚠️ **`config.php` in this repo currently contains real, live database and OCR API credentials committed to version control.** These should be rotated and moved out of source control (e.g. into a `.gitignore`'d local config or environment variables) — do not reuse them.
+
 
 ## Project Structure
 
