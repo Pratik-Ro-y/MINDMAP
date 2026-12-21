@@ -1,0 +1,13 @@
+# Secrets — never commit these
+config.local.php
+.env
+.env.*
+
+# Logs
+*.log
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
